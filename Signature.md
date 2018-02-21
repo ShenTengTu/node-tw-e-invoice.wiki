@@ -8,8 +8,8 @@ Before signing,the request parameters need to be **sorted in ascending order and
 Signature will auto generate if need :
 ```js
 require('dotenv').config();
-const {TaiwanEInvoice, InquirerIdentity, CarrierCardType}= require('./lib/index.js');
-const {Serial}= require('./lib/index.js').APIUtil;
+const {TaiwanEInvoice, InquirerIdentity, CarrierCardType}= require('node-tw-e-invoice');
+const {Serial}= require('node-tw-e-invoice').APIUtil;
 const EInvoice = new TaiwanEInvoice(process.env.APP_ID,process.env.API_KEY);
 const serial = new Serial();
 EInvoice.inquirer(process.env.UUID,InquirerIdentity.Common)
