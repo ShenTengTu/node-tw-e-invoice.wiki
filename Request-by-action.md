@@ -6,8 +6,8 @@ There are *Common action* and *Business Entity action*.You must use `inquirer()`
 Each `action` has specific request parameters schema defined by [joi](https://github.com/hapijs/joi). You will get `ValidationError` if validate fail.
 ```js
 require('dotenv').config();
-const {TaiwanEInvoice, InquirerIdentity, CarrierCardType}= require('./lib/index.js');
-const {Serial}= require('./lib/index.js').APIUtil;
+const {TaiwanEInvoice, InquirerIdentity, CarrierCardType}= require('node-tw-e-invoice');
+const {Serial}= require('node-tw-e-invoice').APIUtil;
 const EInvoice = new TaiwanEInvoice(process.env.APP_ID,process.env.API_KEY);
 const serial = new Serial();
 EInvoice.inquirer(process.env.UUID,InquirerIdentity.Common)
