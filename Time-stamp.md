@@ -8,8 +8,8 @@ You must use `Date` to conform to the schema , they will auto convert into Unix 
 According to API spec ,The timestamp **must plus 10 seconds before send a request**：
 ```js
 require('dotenv').config();
-const {TaiwanEInvoice, InquirerIdentity, CarrierCardType}= require('./lib/index.js');
-const {Serial}= require('./lib/index.js').APIUtil;
+const {TaiwanEInvoice, InquirerIdentity, CarrierCardType}= require('node-tw-e-invoice');
+const {Serial}= require('node-tw-e-invoice').APIUtil;
 const EInvoice = new TaiwanEInvoice(process.env.APP_ID,process.env.API_KEY);
 const serial = new Serial();
 
