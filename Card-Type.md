@@ -3,6 +3,7 @@
 
 The following carrier cards are currently available in the API:
 - `3J0002`:手機條碼 (Mobile barcode)
+
   Below are **Aggregate to Mobile barcode Only**
   - `1K0001`:悠遊卡 (EasyCard)
   - `1H0001`:一卡通 (iPASS)
